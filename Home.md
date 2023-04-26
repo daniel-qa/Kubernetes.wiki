@@ -1,7 +1,7 @@
 
 ## [kubectl-commands](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands)
 
-### kubectl cp
+### * kubectl cp
 
 拷貝檔案
 要注意，pod預設路徑為 workdir, 只能拷貝檔案
